@@ -1,0 +1,155 @@
+[
+  {
+    "id": "4c153d75",
+    "gramos": 120,
+    "precio": 16500,
+    "imagen": "/uploads/4c153d75-b38d9b.jpg",
+    "disponible": false,
+    "nombre": "Patacón burguer",
+    "categoria": "proteina"
+  },
+  {
+    "id": "c7f30669",
+    "gramos": 150,
+    "precio": 16000,
+    "imagen": "/uploads/c7f30669-fab123.jpg",
+    "disponible": true,
+    "nombre": "Churrasco",
+    "categoria": "proteina"
+  },
+  {
+    "id": "c3b721f7",
+    "gramos": null,
+    "precio": 17000,
+    "imagen": "/uploads/c3b721f7-4915ca.jpg",
+    "disponible": true,
+    "nombre": "Carne en bistec",
+    "categoria": "proteina"
+  },
+  {
+    "id": "1face407",
+    "gramos": 190,
+    "precio": 14000,
+    "imagen": "/uploads/1face407-e6857b.jpg",
+    "disponible": false,
+    "nombre": "Steak al chimichurri",
+    "categoria": "proteina"
+  },
+  {
+    "id": "7249fccd",
+    "gramos": null,
+    "precio": 15000,
+    "imagen": "/uploads/7249fccd-f6bcd9.jpg",
+    "disponible": true,
+    "nombre": "Pechuga con chimichurri",
+    "categoria": "proteina"
+  },
+  {
+    "id": "1d7950ab",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/1d7950ab-e369e2.jpg",
+    "disponible": true,
+    "nombre": "Arroz",
+    "categoria": "acompanante"
+  },
+  {
+    "id": "b0d94e2e",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/b0d94e2e-c6b18f.jpg",
+    "disponible": true,
+    "nombre": "Pasta Bechamel",
+    "categoria": "acompanante"
+  },
+  {
+    "id": "bd19ff88",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/bd19ff88-0f268f.jpg",
+    "disponible": true,
+    "nombre": "Patacón",
+    "categoria": "acompanante"
+  },
+  {
+    "id": "868c345d",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/868c345d-80192e.jpg",
+    "disponible": true,
+    "nombre": "Ensalada coleslaw",
+    "categoria": "acompanante"
+  },
+  {
+    "id": "c87a5918",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/c87a5918-75621d.jpg",
+    "disponible": false,
+    "nombre": "Limonada de panela",
+    "categoria": "jugo"
+  },
+  {
+    "id": "103b55d1",
+    "gramos": null,
+    "precio": null,
+    "imagen": "/uploads/103b55d1-b1da7a.jpg",
+    "disponible": false,
+    "nombre": "Conchitas",
+    "categoria": "sopa"
+  },
+  {
+    "id": "0238c7df",
+    "nombre": "Jugo de mango",
+    "categoria": "jugo",
+    "disponible": true,
+    "imagen": "/uploads/0238c7df-ff1366.jpg",
+    "precio": null,
+    "gramos": null
+  },
+  {
+    "id": "6d6534e6",
+    "nombre": "Crema de Ahuyama",
+    "categoria": "sopa",
+    "disponible": true,
+    "imagen": "/uploads/6d6534e6-e5d54c.jpg",
+    "precio": null,
+    "gramos": null
+  },
+  {
+    "id": "fde4eeb7",
+    "nombre": "Papas fritas",
+    "categoria": "adicional",
+    "disponible": false,
+    "imagen": null,
+    "precio": 5000,
+    "gramos": null
+  },
+  {
+    "id": "8bc2e3e3",
+    "nombre": "Coca cola personal",
+    "categoria": "bebida",
+    "disponible": true,
+    "imagen": "/uploads/8bc2e3e3-20d849.jpg",
+    "precio": 4000,
+    "gramos": null
+  },
+  {
+    "id": "62182329",
+    "nombre": "Granizada Lulo",
+    "categoria": "bebida",
+    "disponible": true,
+    "imagen": "/uploads/62182329-a9a76c.jpg",
+    "precio": 8000,
+    "gramos": null
+  },
+  {
+    "id": "03847b00",
+    "nombre": "Granizada Mora",
+    "categoria": "bebida",
+    "disponible": true,
+    "imagen": "/uploads/03847b00-491743.jpg",
+    "precio": 8000,
+    "gramos": null
+  }
+]

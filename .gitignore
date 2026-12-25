@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/venv/
+backend/.venv/
+
+# Local data and secrets
+.env
+.env.*
+!.env.example
+backend/data/orders.json
+
+# Frontend build artifacts and dependencies
+**/node_modules/
+**/.angular/
+**/dist/
+/out-tsc
+/bazel-out
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor and OS files
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
